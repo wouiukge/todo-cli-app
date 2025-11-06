@@ -1,0 +1,8 @@
+{
+  "app_name": "待办事项管理器",
+  "version": "1.0.0",
+  "default_priority": "中",
+  "auto_save": true,
+  "data_file": "todos.json",
+  "max_todos": 1000
+}
